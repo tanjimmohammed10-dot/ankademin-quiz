@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ankademin Quiz</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Ankademin Quiz</h1>
+        <button id="theme-btn">Dark mode</button>
+    </header>
+
+    <main>
+
+        <!-- Här visas quizets frågor och svar -->
+        <section id="quiz-container">
+
+            <!-- Visar vilken fråga användaren befinner sig på -->
+            <p id="question-number">Fråga 1 av 12</p>
+
+            <!-- Här visas den aktuella frågan -->
+            <h2 id="question">Stockholm är Sveriges huvudstad.</h2>
+
+           <!-- Här skapar JavaScript svarsalternativen automatiskt -->
+<div id="answer-buttons"></div>
+
+            <!-- Här visas feedback efter användarens svar -->
+            <p id="feedback"></p>
+
+            <!-- Knapp för att gå vidare till nästa fråga -->
+            <button id="next-btn">Nästa fråga</button>
+
+        </section>
+
+        <!-- Visar resultatet när quizet är färdigt -->
+<section id="result-container" hidden>
+
+    <h2>Ditt resultat</h2>
+
+    <!-- Visar antal rätta svar -->
+    <p id="score"></p>
+
+    <!-- Visar resultatmeddelande -->
+    <p id="result-message"></p>
+
+    <!-- Rubrik för genomgången av användarens svar -->
+    <h3>Genomgång av dina svar</h3>
+
+    <!-- Här skapar JavaScript resultatet för varje fråga -->
+    <div id="answer-review"></div>
+
+</section>
+
+    </main>
+
+</body>
+</html>

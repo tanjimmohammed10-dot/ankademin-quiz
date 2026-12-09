@@ -1,0 +1,241 @@
+/* Variabler som innehåller sidans färger */
+:root {
+    --background: #f1f5f9;
+    --card: #ffffff;
+    --text: #1e293b;
+    --primary: #4f46e5;
+    --border: #cbd5e1;
+}
+
+/* Gör det enklare att hantera storlek och avstånd */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Sidans grundläggande utseende */
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+/* Placerar rubriken och temaknappen bredvid varandra */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+    background-color: var(--card);
+    border-bottom: 1px solid var(--border);
+}
+
+/* Anpassar storleken på sidans rubrik */
+header h1 {
+    font-size: 24px;
+}
+
+/* Centrerar innehållet och begränsar dess bredd */
+main {
+    max-width: 650px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+/* Gemensamt utseende för quizet och resultatet */
+#quiz-container,
+#result-container {
+    background-color: var(--card);
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Texten som visar frågans nummer */
+#question-number {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Frågans rubrik */
+#question {
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+/* Placerar svarsalternativen i två lika stora kolumner */
+#answer-buttons {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+/* Gemensamt utseende för alla knappar */
+button {
+    padding: 12px 20px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background-color: var(--card);
+    color: var(--text);
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Ändrar knappens utseende när musen är över den */
+button:hover {
+    border-color: var(--primary);
+}
+
+/* Knappen för att gå vidare */
+#next-btn {
+    width: 100%;
+    background-color: var(--primary);
+    color: white;
+    margin-top: 20px;
+}
+
+/* Ger feedbacken en egen plats under svaren */
+#feedback {
+    margin-top: 20px;
+    min-height: 24px;
+    font-weight: bold;
+}
+
+/* Visar tydligt när en knapp inte går att klicka på */
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Centrerar innehållet på resultatsidan */
+#result-container {
+    text-align: center;
+}
+
+/* Ger rubriken avstånd till poängen */
+#result-container h2 {
+    margin-bottom: 20px;
+}
+
+/* Gör poängen större och tydligare */
+#score {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Anpassar resultatmeddelandets storlek */
+#result-message {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Färger som används när dark mode är aktivt */
+body.dark-mode {
+    --background: #0f172a;
+    --card: #1e293b;
+    --text: #f1f5f9;
+    --primary: #6366f1;
+    --border: #475569;
+}
+
+/* Gör övergången mellan teman mjukare */
+body {
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Feedbackfärger för light mode */
+:root {
+    --correct: #15803d;
+    --incorrect: #b91c1c;
+    --warning: #b45309;
+}
+
+/* Ljusare feedbackfärger för dark mode */
+body.dark-mode {
+    --correct: #4ade80;
+    --incorrect: #f87171;
+    --warning: #fbbf24;
+}
+
+/* Utseende för varje checkbox-alternativ */
+.checkbox-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Ändrar kantens färg när musen är över alternativet */
+.checkbox-option:hover {
+    border-color: var(--primary);
+}
+
+/* Anpassar checkboxens storlek och färg */
+.checkbox-option input {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--primary);
+    cursor: pointer;
+}
+
+/* Låter bekräftelseknappen ta upp båda kolumnerna */
+.submit-btn {
+    grid-column: 1 / -1;
+    background-color: var(--primary);
+    color: white;
+}
+
+/* Ger rubriken avstånd från slutresultatet */
+#result-container h3 {
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+/* Placerar resultatkorten under varandra */
+#answer-review {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: left;
+}
+
+/* Gemensamt utseende för varje resultatkort */
+.review-item {
+    padding: 20px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+/* Ger texten luft mellan raderna */
+.review-item p {
+    margin-top: 10px;
+    line-height: 1.5;
+}
+
+/* Grön kant för rätt besvarade frågor */
+.review-item.correct {
+    border-left: 5px solid var(--correct);
+}
+
+/* Röd kant för felaktigt besvarade frågor */
+.review-item.incorrect {
+    border-left: 5px solid var(--incorrect);
+}
+
+/* Grön rubrik vid rätt svar */
+.review-item.correct h4 {
+    color: var(--correct);
+}
+
+/* Röd rubrik vid fel svar */
+.review-item.incorrect h4 {
+    color: var(--incorrect);
+}
